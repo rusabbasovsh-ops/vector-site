@@ -9,9 +9,9 @@ BASE = 'https://www.vectorecovery.uz/'
 OG_IMAGE = BASE + 'brand/og/vector-og.jpg'
 LANGS = [('ru', '', 'ru_RU'), ('uz', 'uz/', 'uz_UZ'), ('tg', 'tg/', 'tg_TJ')]
 CITY = {'ru': 'Самарканд', 'uz': 'Samarqand', 'tg': 'Самарқанд'}   # как в подвале каждой версии
-STREET = {'ru': 'ул. Арутюнова, 7', 'uz': 'Arutyunov koʻchasi, 7', 'tg': 'кӯчаи Арутюнов, 7'}   # как в подписи каждой версии (слово владельца 2026-10-27)
-# офис на карте: дом найден геокодером Яндекса («Самарканд, улица Михаила Арутюнова, 7»), точка лежит на той же улице в OpenStreetMap
-MAP = 'https://yandex.uz/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%D0%B0%20%D0%90%D1%80%D1%83%D1%82%D1%8E%D0%BD%D0%BE%D0%B2%D0%B0%2C%207'
+STREET = {'ru': 'ул. Арутюнова, 35А', 'uz': 'Arutyunov koʻchasi, 35A', 'tg': 'кӯчаи Арутюнов, 35А'}   # как в подписи каждой версии (слово владельца 2026-10-27)
+# Публичный адрес консультационного офиса уточнён владельцем 2026-12-03; ссылка ведёт на поиск дома 35А.
+MAP = 'https://yandex.uz/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BA%D0%B0%D0%BD%D0%B4%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%D0%B0%20%D0%90%D1%80%D1%83%D1%82%D1%8E%D0%BD%D0%BE%D0%B2%D0%B0%2C%2035%D0%90'
 OFFICE = {'ru': 'Офис Vector Recovery в Самарканде', 'uz': 'Vector Recovery Samarqand ofisi', 'tg': 'Дафтари Vector Recovery дар Самарқанд'}
 NAMES = ['Вектор Рекавери', 'Вектор Рикавери', 'Вектор', 'Vector', 'Vector Recovery Samarkand', 'Vector Recovery Samarqand', 'Центр восстановления Vector', 'Маркази барқарорсозии Vector', 'Vector tiklanish markazi']
 REGION = {'ru': 'Самаркандская область', 'uz': 'Samarqand viloyati', 'tg': 'вилояти Самарқанд'}
