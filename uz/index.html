@@ -518,6 +518,11 @@ header.top .lang,header.top .top-nav{flex-shrink:0}
   header.top .lang a{min-width:29px}
 }
 
+
+/* Match the subtitle's visual width to the VECTOR wordmark. */
+header.top .logo small{display:flex;align-items:center;justify-content:space-between;width:100%;letter-spacing:0;text-indent:0}
+header.top .logo small i{display:block;font-style:normal;flex:0 0 auto}
+header.top .logo small .logo-space{width:.15em}
 </style>
 </head>
 <body>
@@ -577,7 +582,7 @@ header.top .lang,header.top .top-nav{flex-shrink:0}
 <header class="top"><div class="in">
   <a class="logo" href="#" aria-label="Vector, recovery center">
     <img class="mk" src="../brand/mark-dark.png" alt="" width="66" height="40">
-    <span><img class="wm" src="../brand/wordmark-dark.png" alt="Vector" width="180" height="17"><small>recovery center</small></span>
+    <span><img class="wm" src="../brand/wordmark-dark.png" alt="Vector" width="180" height="17"><small aria-hidden="true"><i>R</i><i>E</i><i>C</i><i>O</i><i>V</i><i>E</i><i>R</i><i>Y</i><i class="logo-space"></i><i>C</i><i>E</i><i>N</i><i>T</i><i>E</i><i>R</i></small></span>
   </a>
   <div class="lang" role="navigation" aria-label="Til"><a href="../" hreflang="ru" lang="ru">RU</a><a href="./" hreflang="uz" lang="uz" aria-current="page">UZ</a><a href="../tg/" hreflang="tg" lang="tg">TJ</a></div>
   <nav class="top-nav" aria-label="Markaz bilan aloqa">
