@@ -480,6 +480,45 @@ html:not(.sc-on) [data-sc-in],html:not(.sc-on) [data-sc-stagger]>*{opacity:1;tra
   .open .text p{color:var(--glaze-white)}
 }
 
+
+/* Night Glaze: balanced original Vector horizontal lock-up, no wrapped subtitle. */
+header.top .in{align-items:center}
+header.top .logo{display:inline-flex;flex:0 0 auto;align-items:center;gap:12px;min-width:0}
+header.top .logo .mk{display:block;flex:0 0 auto;width:58px;height:auto;max-width:none}
+header.top .logo span{display:grid;flex:0 0 auto;justify-items:center;align-content:center;gap:5px;width:146px;min-width:0}
+header.top .logo .wm{display:block;width:100%;height:auto;max-width:none}
+header.top .logo small{display:block;white-space:nowrap;text-align:center;padding:0;font:500 8.5px/1 var(--sans);letter-spacing:.22em;text-indent:.22em;color:var(--glaze-white)}
+header.top .lang,header.top .top-nav{flex-shrink:0}
+@media(max-width:900px){
+  header.top .in{gap:12px}
+  header.top .top-nav .tn-tel span,header.top .top-nav .tn-tg span{display:none}
+  header.top .top-nav .tn-tel,header.top .top-nav .tn-tg{width:44px;padding:0;justify-content:center}
+}
+@media(max-width:640px){
+  header.top .in{gap:8px}
+  header.top .logo{gap:8px}
+  header.top .logo .mk{width:46px}
+  header.top .logo span{width:116px;gap:4px}
+  header.top .logo small{font-size:7.2px;letter-spacing:.17em;text-indent:.17em}
+  header.top .lang{padding:3px}
+  header.top .lang a{min-width:32px;min-height:34px;padding:0 4px}
+}
+@media(max-width:520px){
+  header.top{padding-inline:max(14px,env(safe-area-inset-left)) max(14px,env(safe-area-inset-right))}
+  header.top .logo{gap:7px}
+  header.top .logo .mk{width:40px}
+  header.top .logo span{width:102px;gap:4px}
+  header.top .logo small{font-size:6.7px;letter-spacing:.13em;text-indent:.13em}
+  header.top .top-nav .tn-tel{width:40px;min-height:40px}
+}
+@media(max-width:360px){
+  header.top .logo .mk{width:34px}
+  header.top .logo span{width:88px;gap:3px}
+  header.top .logo small{font-size:6.1px;letter-spacing:.09em;text-indent:.09em}
+  header.top .in{gap:6px}
+  header.top .lang a{min-width:29px}
+}
+
 </style>
 </head>
 <body>
