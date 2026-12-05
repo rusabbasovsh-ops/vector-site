@@ -7,7 +7,7 @@
 <title>Реабилитационный центр в Узбекистане — Vector Recovery, Самарканд</title>
 <meta name="description" content="Помощь при алкогольной, наркотической и игровой зависимости: стационар в Самарканде, лицензия Минздрава. Бесплатная консультация. Анонимно: без паспорта и без постановки на учёт.">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#FAF7F1">
+<meta name="theme-color" content="#21595C">
 <!-- seo -->
 <meta name="msvalidate.01" content="4F3E44C07FF31C59F0D8C8C4557FF5A1" />
 <meta name="yandex-verification" content="97ec3f3dec84a26f" />
@@ -402,6 +402,252 @@ html:not(.sc-on) [data-sc-in],html:not(.sc-on) [data-sc-stagger]>*{opacity:1;tra
 .qa-a .note{margin-top:16px;font:500 14px/1.5 var(--sans);color:var(--ink-soft)}
 @media (prefers-reduced-motion:reduce){.qa summary::after{transition:none}}
 
+
+/* Vector — Samarkand Glaze / Night Glaze (design preview, 2026-12-05) */
+:root{
+  --forest:#173E40; --forest-2:#102F32; --forest-3:#245B5D;
+  --teal:#285F61; --sage:#729C98; --mint:#C3D5CD;
+  --cream:#E7E5DB; --paper:#F5F2E9; --line:#D8DCD3;
+  --ink:#173E40; --ink-soft:#405C5C; --saffron:#B7A078;
+  --glaze-white:#F7F3EA; --glaze-gold:#DFC08B;
+  --sc-canvas:var(--paper); --sc-surface:var(--cream);
+  --sc-ink:var(--ink); --sc-ink-soft:var(--ink-soft);
+  --sc-accent:var(--teal); --sc-accent-ink:var(--glaze-white);
+  --sc-shadow-color:183 46% 15%;
+}
+/* Retain the original locally hosted display/body fonts; use Manrope for reading. */
+.txt p,.names li{font:400 clamp(1rem,.96rem + .28vw,1.15rem)/1.72 var(--sans)}
+.txt h2,.qa summary,.txt .quote{font-family:var(--serif)}
+.txt p em{font-weight:500}
+.txt .label b,.tcol .label b{color:#577C78}
+.open .text p{font:400 clamp(1rem,.91rem + .36vw,1.23rem)/1.62 var(--sans);max-width:35em;color:var(--glaze-white)}
+.open .text p em{color:#DFE9DF;font-weight:500}
+.open h1,.open h1 em{color:var(--glaze-white)}
+.open .label{color:var(--glaze-gold)}
+.open .rule{background:var(--glaze-gold);opacity:.8}
+.open .hero-note,.open .hero-note a{color:var(--glaze-white)}
+.open .hero-note svg{color:var(--glaze-gold)}
+.open .hero-note a{text-decoration-color:var(--glaze-gold)}
+.open{background:var(--forest-2)}
+.open::before{background:
+  linear-gradient(180deg,rgba(16,47,50,.68) 0%,transparent 20%),
+  radial-gradient(ellipse at 8% 13%,rgba(183,160,120,.26) 0%,transparent 34%),
+  radial-gradient(ellipse at 28% 84%,rgba(36,91,93,.40) 0%,transparent 45%),
+  linear-gradient(90deg,#102f32 0%,rgba(23,62,64,.99) 28%,rgba(23,62,64,.94) 43%,rgba(23,62,64,.72) 54%,rgba(23,62,64,.25) 68%,transparent 84%)}
+.top{background:linear-gradient(110deg,rgba(23,62,64,.98),rgba(16,47,50,.88));padding-bottom:18px;border-bottom:1px solid rgba(195,213,205,.22)}
+.top .logo .mk,.top .logo .wm{filter:brightness(0) saturate(100%) invert(96%) sepia(9%) saturate(215%) hue-rotate(358deg) brightness(104%) contrast(96%)}
+.top .logo small{color:var(--glaze-white)}
+.top-nav a,.lang{background:rgba(23,62,64,.64);color:var(--glaze-white);box-shadow:0 0 0 1px rgba(195,213,205,.34)}
+.lang a{color:var(--glaze-white)}
+.lang a[aria-current="page"]{background:var(--cream);color:var(--forest-2)}
+@media(hover:hover) and (pointer:fine){
+  .top-nav a:hover,.lang a:not([aria-current]):hover{background:var(--forest-3);color:var(--glaze-white)}
+}
+.scene-tag{background:rgba(23,62,64,.92);color:var(--glaze-white)}
+.btn-main{color:var(--glaze-white);background:linear-gradient(115deg,#173E40,#245B5D,#336E70,#245B5D,#173E40);background-size:280% 100%;box-shadow:0 16px 28px -18px rgba(16,47,50,.75)}
+.btn-line,.dock .btn-line{color:var(--forest);background:linear-gradient(var(--paper),var(--paper)) padding-box,linear-gradient(115deg,#729C98,#285F61,#C3D5CD,#285F61,#729C98) border-box;background-size:100% 100%,280% 100%}
+.open .btn-main,.btn-main.on-dark{color:var(--forest-2);background:linear-gradient(115deg,#E7E5DB,#F7F3EA,#E9D8B7,#F7F3EA,#E7E5DB);background-size:280% 100%}
+.open .btn-line,.btn-line.on-dark{color:var(--glaze-white);border:1.5px solid rgba(231,229,219,.82);background:rgba(16,47,50,.35);animation:none}
+.open .btn-line:focus-visible,.top a:focus-visible{outline-color:var(--glaze-gold)}
+.pcard{background:rgba(23,62,64,.94);color:var(--glaze-white)}
+.pcard i,.pcard small{color:var(--mint)}
+.pcard li+li{border-color:rgba(195,213,205,.25)}
+.pcard i{border-color:rgba(195,213,205,.55)}
+.band-dark{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 170px,transparent 170px,transparent calc(100% - 170px),var(--forest) calc(100% - 170px),var(--paper) 100%),radial-gradient(ellipse at 11% 35%,rgba(183,160,120,.20),transparent 45%),linear-gradient(135deg,var(--forest-2),var(--forest-3),var(--forest))}
+.band-mint{background:linear-gradient(180deg,var(--paper) 0,transparent 160px,transparent calc(100% - 160px),var(--paper) 100%),radial-gradient(ellipse at 85% 25%,#E4D7BE,transparent 55%),linear-gradient(135deg,#DFE7DD,#C3D5CD,#E7E5DB)}
+.sign,.chess.sign{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 170px,transparent 170px),radial-gradient(ellipse at 12% 38%,rgba(183,160,120,.18),transparent 50%),linear-gradient(135deg,var(--forest-2),var(--forest-3))!important}
+.band-dark .label,.sign .label,.band-dark .txt .label b,.sign .txt .label b{color:var(--glaze-gold)}
+.band-dark .txt p,.sign .txt p{color:var(--glaze-white)}
+.band-dark .txt p em,.sign .txt p em,.band-dark .txt h2 em,.sign .txt h2 em,.sign .regards{color:var(--mint)}
+.dock{background:rgba(245,242,233,.97)}
+@media(max-width:1000px){
+  .open .text p{max-width:42em}
+  .top{padding-bottom:12px}
+}
+@media(max-width:640px){
+  .open .text p{font-size:1rem;line-height:1.62}
+  .open .label{letter-spacing:.19em;font-size:11px}
+  .band-dark{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 100px,transparent 100px,transparent calc(100% - 100px),var(--forest) calc(100% - 100px),var(--paper) 100%),linear-gradient(135deg,var(--forest-2),var(--forest-3))}
+  .chess.sign{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 100px,transparent 100px),linear-gradient(135deg,var(--forest-2),var(--forest-3))!important}
+}
+@media(min-aspect-ratio:1/1) and (max-height:860px) and (min-width:1001px){
+  .open .text p{font-size:18px;line-height:1.54}
+}
+@media(max-aspect-ratio:1/1){
+  .open .bg::after{background:linear-gradient(180deg,rgba(16,47,50,.45),transparent 24%,transparent 60%,var(--forest-2) 100%)}
+  .open .text{background:radial-gradient(ellipse at 0 100%,rgba(183,160,120,.13),transparent 50%),linear-gradient(155deg,var(--forest-2),var(--forest))}
+  .open .text p{color:var(--glaze-white)}
+}
+
+
+/* Night Glaze: balanced original Vector horizontal lock-up, no wrapped subtitle. */
+header.top .in{align-items:center}
+header.top .logo{display:inline-flex;flex:0 0 auto;align-items:center;gap:12px;min-width:0}
+header.top .logo .mk{display:block;flex:0 0 auto;width:58px;height:auto;max-width:none}
+header.top .logo span{display:grid;flex:0 0 auto;justify-items:center;align-content:center;gap:5px;width:146px;min-width:0}
+header.top .logo .wm{display:block;width:100%;height:auto;max-width:none}
+header.top .logo small{display:block;white-space:nowrap;text-align:center;padding:0;transform:translateY(3px);font:500 8.5px/1 var(--sans);letter-spacing:.22em;text-indent:.22em;color:var(--glaze-white)}
+header.top .lang,header.top .top-nav{flex-shrink:0}
+@media(max-width:900px){
+  header.top .in{gap:12px}
+  header.top .top-nav .tn-tel span,header.top .top-nav .tn-tg span{display:none}
+  header.top .top-nav .tn-tel,header.top .top-nav .tn-tg{width:44px;padding:0;justify-content:center}
+}
+@media(max-width:640px){
+  header.top .in{gap:8px}
+  header.top .logo{gap:8px}
+  header.top .logo .mk{width:46px}
+  header.top .logo span{width:116px;gap:4px}
+  header.top .logo small{font-size:7.2px;letter-spacing:.17em;text-indent:.17em}
+  header.top .lang{padding:3px}
+  header.top .lang a{min-width:32px;min-height:34px;padding:0 4px}
+}
+@media(max-width:520px){
+  header.top{padding-inline:max(14px,env(safe-area-inset-left)) max(14px,env(safe-area-inset-right))}
+  header.top .logo{gap:7px}
+  header.top .logo .mk{width:40px}
+  header.top .logo span{width:102px;gap:4px}
+  header.top .logo small{font-size:6.7px;letter-spacing:.13em;text-indent:.13em}
+  header.top .top-nav .tn-tel{width:40px;min-height:40px}
+}
+@media(max-width:360px){
+  header.top .logo .mk{width:34px}
+  header.top .logo span{width:88px;gap:3px}
+  header.top .logo small{font-size:6.1px;letter-spacing:.09em;text-indent:.09em}
+  header.top .in{gap:6px}
+  header.top .lang a{min-width:29px}
+}
+
+
+/* Match the subtitle's visual width to the VECTOR wordmark. */
+header.top .logo small{display:flex;align-items:center;justify-content:space-between;width:100%;letter-spacing:0;text-indent:0}
+header.top .logo small i{display:block;font-style:normal;flex:0 0 auto}
+header.top .logo small .logo-space{width:.15em}
+
+/* Vector — Samarkand Glaze / Majolica (palette comparison). */
+:root{
+  --forest:#194E51; --forest-2:#164447; --forest-3:#2B6B6D;
+  --teal:#28686C; --sage:#83A9A1; --mint:#BDD0C8;
+  --cream:#E6EDE7; --paper:#F0F3EF; --line:#D3DDD6;
+  --ink:#19484B; --ink-soft:#496866; --saffron:#95A18C;
+  --glaze-white:#F3F6EF; --glaze-gold:#C7DED4;
+  --sc-shadow-color:182 42% 19%;
+}
+.open{background:var(--forest-2)}
+.open::before{background:
+  linear-gradient(180deg,rgba(22,68,71,.62) 0%,transparent 20%),
+  radial-gradient(ellipse at 4% 52%,rgba(149,161,140,.15) 0%,transparent 35%),
+  radial-gradient(ellipse at 46% 83%,rgba(189,208,200,.24) 0%,rgba(78,145,143,.12) 24%,transparent 51%),
+  linear-gradient(90deg,#164447 0%,rgba(29,83,86,.99) 28%,rgba(31,87,89,.95) 43%,rgba(43,107,109,.76) 54%,rgba(43,107,109,.27) 69%,transparent 84%)}
+header.top{background:radial-gradient(ellipse at 77% 0%,rgba(73,135,133,.35),transparent 65%),linear-gradient(110deg,#1A5154,#21595C);border-bottom-color:rgba(189,208,200,.28)}
+.top-nav a,.lang{background:rgba(25,78,81,.54);box-shadow:0 0 0 1px rgba(189,208,200,.38)}
+.scene-tag{background:rgba(25,78,81,.94)}
+.open .text p em{color:#D9E9E1}
+.btn-main{color:var(--glaze-white);background:linear-gradient(115deg,#194E51,#2B6B6D,#3B8180,#2B6B6D,#194E51);background-size:280% 100%}
+.btn-line,.dock .btn-line{background:linear-gradient(var(--paper),var(--paper)) padding-box,linear-gradient(115deg,#83A9A1,#28686C,#BDD0C8,#28686C,#83A9A1) border-box;background-size:100% 100%,280% 100%}
+.open .btn-main,.btn-main.on-dark{color:var(--forest-2);background:linear-gradient(115deg,#D9E6DE,#F3F6EF,#BDD0C8,#F3F6EF,#D9E6DE);background-size:280% 100%}
+.open .btn-line,.btn-line.on-dark{border-color:rgba(217,230,222,.82);background:rgba(22,68,71,.34)}
+.pcard{background:rgba(25,78,81,.94)}
+.band-dark{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 170px,transparent 170px,transparent calc(100% - 170px),var(--forest) calc(100% - 170px),var(--paper) 100%),radial-gradient(ellipse at 45% 72%,rgba(189,208,200,.2),transparent 53%),linear-gradient(135deg,#164447,#2B6B6D,#194E51)}
+.band-mint{background:linear-gradient(180deg,var(--paper) 0,transparent 160px,transparent calc(100% - 160px),var(--paper) 100%),radial-gradient(ellipse at 85% 25%,#D3E5DE,transparent 55%),linear-gradient(135deg,#E0EAE3,#BDD0C8,#E6EDE7)}
+.sign,.chess.sign{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 170px,transparent 170px),radial-gradient(ellipse at 45% 72%,rgba(189,208,200,.18),transparent 55%),linear-gradient(135deg,#164447,#2B6B6D)!important}
+.dock{background:rgba(240,243,239,.97)}
+@media(max-width:640px){
+  .band-dark{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 100px,transparent 100px,transparent calc(100% - 100px),var(--forest) calc(100% - 100px),var(--paper) 100%),radial-gradient(ellipse at 45% 72%,rgba(189,208,200,.16),transparent 55%),linear-gradient(135deg,#164447,#2B6B6D)}
+  .chess.sign{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 100px,transparent 100px),radial-gradient(ellipse at 45% 72%,rgba(189,208,200,.14),transparent 55%),linear-gradient(135deg,#164447,#2B6B6D)!important}
+}
+@media(max-aspect-ratio:1/1){
+  .open .bg::after{background:linear-gradient(180deg,rgba(22,68,71,.43),transparent 24%,transparent 60%,var(--forest-2) 100%)}
+  .open .text{background:radial-gradient(ellipse at 0 100%,rgba(189,208,200,.18),transparent 50%),linear-gradient(155deg,#164447,#245F61)}
+}
+
+
+/* Samarkand Glaze — continuous transitions, Majolica as the anchor. */
+header.top{
+  background:linear-gradient(180deg,rgba(22,68,71,.36),rgba(22,68,71,0));
+  border-bottom:0;
+}
+header.top .top-nav a,header.top .lang{background:rgba(22,68,71,.62)}
+@media(hover:hover) and (pointer:fine){
+  header.top .top-nav a:hover{background:var(--forest-3)}
+}
+/* A continuous sequence: porcelain and saffron, Registan mist, Majolica, then Night Glaze. */
+#listen{background:linear-gradient(180deg,#F0F3EF 0%,#F0F0E9 52%,#EBE8DD 100%)}
+#consult{background:linear-gradient(180deg,#EBE8DD 0%,#EDE6D6 45%,#E6E8DE 100%)}
+#against{background:linear-gradient(180deg,#E6E8DE 0%,#E3ECE5 54%,#DCE8E2 100%)}
+#home{background:linear-gradient(180deg,#DCE8E2 0%,#E4EEE9 54%,var(--paper) 100%)}
+#program.band-dark{background:
+  linear-gradient(180deg,var(--paper) 0,transparent clamp(100px,13vw,170px),transparent calc(100% - clamp(100px,13vw,170px)),var(--paper) 100%),
+  radial-gradient(ellipse at 68% 56%,rgba(189,208,200,.19),transparent 55%),
+  linear-gradient(135deg,#164447,#2B6B6D,#194E51)}
+main>.trip{background:linear-gradient(180deg,var(--paper),#E4EEE8 55%,#DDE9E4)}
+#family.band-mint{background:linear-gradient(180deg,#DDE9E4 0%,#C9DBD3 34%,#D4E3DC 71%,#E3ECE6 100%)}
+#after{background:linear-gradient(180deg,#E3ECE6 0%,#E8EFEB 50%,#E1EBE7 100%)}
+#team{background:linear-gradient(180deg,#E1EBE7 0%,#E8EEE8 49%,#EBECE3 100%)}
+#docs{background:linear-gradient(180deg,#EBECE3 0%,#EEE9DC 52%,#EFECE3 100%)}
+#faq{background:linear-gradient(180deg,#EFECE3 0%,#F2F0E8 52%,var(--paper) 100%)}
+#contact.chess.sign{background:
+  linear-gradient(180deg,var(--paper) 0,transparent clamp(100px,13vw,170px)),
+  radial-gradient(ellipse at 15% 44%,rgba(183,160,120,.14),transparent 50%),
+  radial-gradient(ellipse at 78% 76%,rgba(114,156,152,.18),transparent 53%),
+  linear-gradient(135deg,#102F32,#245B5D,#173E40)!important}
+
+
+/* Native Vector glaze assets: preserve the original soft light and fine texture. */
+:root{
+  --texture-majolica:url('/brand/glaze/majolica.webp');
+  --texture-ivory:url('/brand/glaze/ivory.webp');
+  --texture-registan:url('/brand/glaze/registan.webp');
+  --texture-night:url('/brand/glaze/night.webp');
+  --glaze-fade:clamp(96px,11vw,164px);
+  --glaze-join:#DCE8E2;
+}
+/* The transition occupies its own space beneath the hero's text and controls. */
+.open{padding-bottom:var(--glaze-fade)}
+.open::before{
+  background:
+    linear-gradient(90deg,rgba(14,55,58,.70),rgba(14,55,58,.60) 35%,rgba(14,55,58,.25) 65%,rgba(14,55,58,.05)),
+    var(--texture-majolica) center/100% 100% no-repeat;
+  -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 35%,rgba(0,0,0,.85) 51%,transparent 86%);
+  mask-image:linear-gradient(90deg,#000 0%,#000 35%,rgba(0,0,0,.85) 51%,transparent 86%);
+}
+.open::after{content:"";position:absolute;inset:auto 0 0;height:var(--glaze-fade);z-index:0;pointer-events:none;
+  background:linear-gradient(180deg,transparent 0%,rgba(220,232,226,.23) 27%,rgba(220,232,226,.74) 67%,var(--glaze-join) 100%)}
+.open .text{z-index:1}
+.open .scene-tag{z-index:2;bottom:calc(28px + var(--glaze-fade))}
+header.top{background:linear-gradient(180deg,rgba(22,68,71,.53),transparent)}
+/* The section endpoints share a color. The untouched branded textures become visible
+   between those endpoints, rather than replacing the site with flat single colors. */
+#listen{--a:var(--glaze-join);--b:#E7E5DB;--texture:var(--texture-registan)}
+#consult{--a:#E7E5DB;--b:#E6E8DE;--texture:var(--texture-ivory)}
+#against{--a:#E6E8DE;--b:#DCE8E2;--texture:var(--texture-ivory)}
+#home{--a:#DCE8E2;--b:var(--paper);--texture:var(--texture-registan)}
+main>.trip{--a:var(--paper);--b:#DDE9E4;--texture:var(--texture-ivory)}
+#family.band-mint{--a:#DDE9E4;--b:#E3ECE6;--texture:var(--texture-registan)}
+#after{--a:#E3ECE6;--b:#E1EBE7;--texture:var(--texture-registan)}
+#team{--a:#E1EBE7;--b:#EBECE3;--texture:var(--texture-registan)}
+#docs{--a:#EBECE3;--b:#EFECE3;--texture:var(--texture-ivory)}
+#faq{--a:#EFECE3;--b:var(--paper);--texture:var(--texture-ivory)}
+#listen,#consult,#against,#home,main>.trip,#family.band-mint,#after,#team,#docs,#faq{
+  background:
+    linear-gradient(180deg,var(--a) 0%,transparent 24%,transparent 76%,var(--b) 100%),
+    linear-gradient(rgba(240,243,239,.23),rgba(240,243,239,.23)),
+    var(--texture) center/100% 100% no-repeat;
+}
+#program.band-dark{background:
+  linear-gradient(180deg,var(--paper) 0,transparent clamp(100px,13vw,170px),transparent calc(100% - clamp(100px,13vw,170px)),var(--paper) 100%),
+  linear-gradient(110deg,rgba(16,55,58,.68),rgba(16,55,58,.42)),
+  var(--texture-majolica) center/100% 100% no-repeat}
+#contact.chess.sign{background:
+  linear-gradient(180deg,var(--paper) 0,transparent clamp(100px,13vw,170px)),
+  linear-gradient(110deg,rgba(16,47,50,.57),rgba(16,47,50,.37)),
+  var(--texture-night) center/100% 100% no-repeat!important}
+@media(max-aspect-ratio:1/1){
+  .open{padding-bottom:var(--glaze-fade)}
+  .open .text{background:linear-gradient(135deg,rgba(16,55,58,.72),rgba(16,55,58,.63)),var(--texture-majolica) center/100% 100% no-repeat}
+  .open .scene-tag{bottom:auto;top:calc(56svh - 52px)}
+}
+
 </style>
 </head>
 <body>
@@ -461,7 +707,7 @@ html:not(.sc-on) [data-sc-in],html:not(.sc-on) [data-sc-stagger]>*{opacity:1;tra
 <header class="top"><div class="in">
   <a class="logo" href="#" aria-label="Vector, recovery center">
     <img class="mk" src="brand/mark-dark.png" alt="" width="66" height="40">
-    <span><img class="wm" src="brand/wordmark-dark.png" alt="Vector" width="180" height="17"><small>recovery center</small></span>
+    <span><img class="wm" src="brand/wordmark-dark.png" alt="Vector" width="180" height="17"><small aria-hidden="true"><i>R</i><i>E</i><i>C</i><i>O</i><i>V</i><i>E</i><i>R</i><i>Y</i><i class="logo-space"></i><i>C</i><i>E</i><i>N</i><i>T</i><i>E</i><i>R</i></small></span>
   </a>
   <div class="lang" role="navigation" aria-label="Язык"><a href="./" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="uz/" hreflang="uz" lang="uz">UZ</a><a href="tg/" hreflang="tg" lang="tg">TJ</a></div>
   <nav class="top-nav" aria-label="Связь с центром">
