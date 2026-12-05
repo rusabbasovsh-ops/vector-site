@@ -562,6 +562,37 @@ header.top{background:radial-gradient(ellipse at 77% 0%,rgba(73,135,133,.35),tra
   .open .text{background:radial-gradient(ellipse at 0 100%,rgba(189,208,200,.18),transparent 50%),linear-gradient(155deg,#164447,#245F61)}
 }
 
+
+/* Samarkand Glaze — continuous transitions, Majolica as the anchor. */
+header.top{
+  background:linear-gradient(180deg,rgba(22,68,71,.36),rgba(22,68,71,0));
+  border-bottom:0;
+}
+header.top .top-nav a,header.top .lang{background:rgba(22,68,71,.62)}
+@media(hover:hover) and (pointer:fine){
+  header.top .top-nav a:hover{background:var(--forest-3)}
+}
+/* A continuous sequence: porcelain and saffron, Registan mist, Majolica, then Night Glaze. */
+#listen{background:linear-gradient(180deg,#F0F3EF 0%,#F0F0E9 52%,#EBE8DD 100%)}
+#consult{background:linear-gradient(180deg,#EBE8DD 0%,#EDE6D6 45%,#E6E8DE 100%)}
+#against{background:linear-gradient(180deg,#E6E8DE 0%,#E3ECE5 54%,#DCE8E2 100%)}
+#home{background:linear-gradient(180deg,#DCE8E2 0%,#E4EEE9 54%,var(--paper) 100%)}
+#program.band-dark{background:
+  linear-gradient(180deg,var(--paper) 0,transparent clamp(100px,13vw,170px),transparent calc(100% - clamp(100px,13vw,170px)),var(--paper) 100%),
+  radial-gradient(ellipse at 68% 56%,rgba(189,208,200,.19),transparent 55%),
+  linear-gradient(135deg,#164447,#2B6B6D,#194E51)}
+main>.trip{background:linear-gradient(180deg,var(--paper),#E4EEE8 55%,#DDE9E4)}
+#family.band-mint{background:linear-gradient(180deg,#DDE9E4 0%,#C9DBD3 34%,#D4E3DC 71%,#E3ECE6 100%)}
+#after{background:linear-gradient(180deg,#E3ECE6 0%,#E8EFEB 50%,#E1EBE7 100%)}
+#team{background:linear-gradient(180deg,#E1EBE7 0%,#E8EEE8 49%,#EBECE3 100%)}
+#docs{background:linear-gradient(180deg,#EBECE3 0%,#EEE9DC 52%,#EFECE3 100%)}
+#faq{background:linear-gradient(180deg,#EFECE3 0%,#F2F0E8 52%,var(--paper) 100%)}
+#contact.chess.sign{background:
+  linear-gradient(180deg,var(--paper) 0,transparent clamp(100px,13vw,170px)),
+  radial-gradient(ellipse at 15% 44%,rgba(183,160,120,.14),transparent 50%),
+  radial-gradient(ellipse at 78% 76%,rgba(114,156,152,.18),transparent 53%),
+  linear-gradient(135deg,#102F32,#245B5D,#173E40)!important}
+
 </style>
 </head>
 <body>
