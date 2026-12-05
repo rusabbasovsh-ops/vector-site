@@ -7,7 +7,7 @@
 <title>Oʻzbekistondagi reabilitatsiya markazi — Vector Recovery, Samarqand</title>
 <meta name="description" content="Alkogol, giyohvand moddalar va qimorga qaramlikda yordam: Samarqandda statsionar, Sogʻliqni saqlash vazirligi litsenziyasi. Bepul konsultatsiya, anonim, hisobga qoʻymaymiz.">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#173E40">
+<meta name="theme-color" content="#21595C">
 <!-- seo -->
 <meta name="msvalidate.01" content="4F3E44C07FF31C59F0D8C8C4557FF5A1" />
 <meta name="yandex-verification" content="97ec3f3dec84a26f" />
@@ -523,6 +523,44 @@ header.top .lang,header.top .top-nav{flex-shrink:0}
 header.top .logo small{display:flex;align-items:center;justify-content:space-between;width:100%;letter-spacing:0;text-indent:0}
 header.top .logo small i{display:block;font-style:normal;flex:0 0 auto}
 header.top .logo small .logo-space{width:.15em}
+
+/* Vector — Samarkand Glaze / Majolica (palette comparison). */
+:root{
+  --forest:#194E51; --forest-2:#164447; --forest-3:#2B6B6D;
+  --teal:#28686C; --sage:#83A9A1; --mint:#BDD0C8;
+  --cream:#E6EDE7; --paper:#F0F3EF; --line:#D3DDD6;
+  --ink:#19484B; --ink-soft:#496866; --saffron:#95A18C;
+  --glaze-white:#F3F6EF; --glaze-gold:#C7DED4;
+  --sc-shadow-color:182 42% 19%;
+}
+.open{background:var(--forest-2)}
+.open::before{background:
+  linear-gradient(180deg,rgba(22,68,71,.62) 0%,transparent 20%),
+  radial-gradient(ellipse at 4% 52%,rgba(149,161,140,.15) 0%,transparent 35%),
+  radial-gradient(ellipse at 46% 83%,rgba(189,208,200,.24) 0%,rgba(78,145,143,.12) 24%,transparent 51%),
+  linear-gradient(90deg,#164447 0%,rgba(29,83,86,.99) 28%,rgba(31,87,89,.95) 43%,rgba(43,107,109,.76) 54%,rgba(43,107,109,.27) 69%,transparent 84%)}
+header.top{background:radial-gradient(ellipse at 77% 0%,rgba(73,135,133,.35),transparent 65%),linear-gradient(110deg,#1A5154,#21595C);border-bottom-color:rgba(189,208,200,.28)}
+.top-nav a,.lang{background:rgba(25,78,81,.54);box-shadow:0 0 0 1px rgba(189,208,200,.38)}
+.scene-tag{background:rgba(25,78,81,.94)}
+.open .text p em{color:#D9E9E1}
+.btn-main{color:var(--glaze-white);background:linear-gradient(115deg,#194E51,#2B6B6D,#3B8180,#2B6B6D,#194E51);background-size:280% 100%}
+.btn-line,.dock .btn-line{background:linear-gradient(var(--paper),var(--paper)) padding-box,linear-gradient(115deg,#83A9A1,#28686C,#BDD0C8,#28686C,#83A9A1) border-box;background-size:100% 100%,280% 100%}
+.open .btn-main,.btn-main.on-dark{color:var(--forest-2);background:linear-gradient(115deg,#D9E6DE,#F3F6EF,#BDD0C8,#F3F6EF,#D9E6DE);background-size:280% 100%}
+.open .btn-line,.btn-line.on-dark{border-color:rgba(217,230,222,.82);background:rgba(22,68,71,.34)}
+.pcard{background:rgba(25,78,81,.94)}
+.band-dark{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 170px,transparent 170px,transparent calc(100% - 170px),var(--forest) calc(100% - 170px),var(--paper) 100%),radial-gradient(ellipse at 45% 72%,rgba(189,208,200,.2),transparent 53%),linear-gradient(135deg,#164447,#2B6B6D,#194E51)}
+.band-mint{background:linear-gradient(180deg,var(--paper) 0,transparent 160px,transparent calc(100% - 160px),var(--paper) 100%),radial-gradient(ellipse at 85% 25%,#D3E5DE,transparent 55%),linear-gradient(135deg,#E0EAE3,#BDD0C8,#E6EDE7)}
+.sign,.chess.sign{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 170px,transparent 170px),radial-gradient(ellipse at 45% 72%,rgba(189,208,200,.18),transparent 55%),linear-gradient(135deg,#164447,#2B6B6D)!important}
+.dock{background:rgba(240,243,239,.97)}
+@media(max-width:640px){
+  .band-dark{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 100px,transparent 100px,transparent calc(100% - 100px),var(--forest) calc(100% - 100px),var(--paper) 100%),radial-gradient(ellipse at 45% 72%,rgba(189,208,200,.16),transparent 55%),linear-gradient(135deg,#164447,#2B6B6D)}
+  .chess.sign{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 100px,transparent 100px),radial-gradient(ellipse at 45% 72%,rgba(189,208,200,.14),transparent 55%),linear-gradient(135deg,#164447,#2B6B6D)!important}
+}
+@media(max-aspect-ratio:1/1){
+  .open .bg::after{background:linear-gradient(180deg,rgba(22,68,71,.43),transparent 24%,transparent 60%,var(--forest-2) 100%)}
+  .open .text{background:radial-gradient(ellipse at 0 100%,rgba(189,208,200,.18),transparent 50%),linear-gradient(155deg,#164447,#245F61)}
+}
+
 </style>
 </head>
 <body>
