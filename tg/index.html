@@ -593,6 +593,62 @@ main>.trip{background:linear-gradient(180deg,var(--paper),#E4EEE8 55%,#DDE9E4)}
   radial-gradient(ellipse at 78% 76%,rgba(114,156,152,.18),transparent 53%),
   linear-gradient(135deg,#102F32,#245B5D,#173E40)!important}
 
+
+/* Native Vector glaze assets: preserve the original soft light and fine texture. */
+:root{
+  --texture-majolica:url('/brand/glaze/majolica.png');
+  --texture-ivory:url('/brand/glaze/ivory.png');
+  --texture-registan:url('/brand/glaze/registan.png');
+  --texture-night:url('/brand/glaze/night.png');
+  --glaze-fade:clamp(96px,11vw,164px);
+  --glaze-join:#DCE8E2;
+}
+/* The transition occupies its own space beneath the hero's text and controls. */
+.open{padding-bottom:var(--glaze-fade)}
+.open::before{
+  background:
+    linear-gradient(90deg,rgba(14,55,58,.70),rgba(14,55,58,.60) 35%,rgba(14,55,58,.25) 65%,rgba(14,55,58,.05)),
+    var(--texture-majolica) center/100% 100% no-repeat;
+  -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 35%,rgba(0,0,0,.85) 51%,transparent 86%);
+  mask-image:linear-gradient(90deg,#000 0%,#000 35%,rgba(0,0,0,.85) 51%,transparent 86%);
+}
+.open::after{content:"";position:absolute;inset:auto 0 0;height:var(--glaze-fade);z-index:0;pointer-events:none;
+  background:linear-gradient(180deg,transparent 0%,rgba(220,232,226,.23) 27%,rgba(220,232,226,.74) 67%,var(--glaze-join) 100%)}
+.open .text{z-index:1}
+.open .scene-tag{z-index:2;bottom:calc(28px + var(--glaze-fade))}
+header.top{background:linear-gradient(180deg,rgba(22,68,71,.53),transparent)}
+/* The section endpoints share a color. The untouched branded textures become visible
+   between those endpoints, rather than replacing the site with flat single colors. */
+#listen{--a:var(--glaze-join);--b:#E7E5DB;--texture:var(--texture-registan)}
+#consult{--a:#E7E5DB;--b:#E6E8DE;--texture:var(--texture-ivory)}
+#against{--a:#E6E8DE;--b:#DCE8E2;--texture:var(--texture-ivory)}
+#home{--a:#DCE8E2;--b:var(--paper);--texture:var(--texture-registan)}
+main>.trip{--a:var(--paper);--b:#DDE9E4;--texture:var(--texture-ivory)}
+#family.band-mint{--a:#DDE9E4;--b:#E3ECE6;--texture:var(--texture-registan)}
+#after{--a:#E3ECE6;--b:#E1EBE7;--texture:var(--texture-registan)}
+#team{--a:#E1EBE7;--b:#EBECE3;--texture:var(--texture-registan)}
+#docs{--a:#EBECE3;--b:#EFECE3;--texture:var(--texture-ivory)}
+#faq{--a:#EFECE3;--b:var(--paper);--texture:var(--texture-ivory)}
+#listen,#consult,#against,#home,main>.trip,#family.band-mint,#after,#team,#docs,#faq{
+  background:
+    linear-gradient(180deg,var(--a) 0%,transparent 24%,transparent 76%,var(--b) 100%),
+    linear-gradient(rgba(240,243,239,.23),rgba(240,243,239,.23)),
+    var(--texture) center/100% 100% no-repeat;
+}
+#program.band-dark{background:
+  linear-gradient(180deg,var(--paper) 0,transparent clamp(100px,13vw,170px),transparent calc(100% - clamp(100px,13vw,170px)),var(--paper) 100%),
+  linear-gradient(110deg,rgba(16,55,58,.68),rgba(16,55,58,.42)),
+  var(--texture-majolica) center/100% 100% no-repeat}
+#contact.chess.sign{background:
+  linear-gradient(180deg,var(--paper) 0,transparent clamp(100px,13vw,170px)),
+  linear-gradient(110deg,rgba(16,47,50,.57),rgba(16,47,50,.37)),
+  var(--texture-night) center/100% 100% no-repeat!important}
+@media(max-aspect-ratio:1/1){
+  .open{padding-bottom:var(--glaze-fade)}
+  .open .text{background:linear-gradient(135deg,rgba(16,55,58,.72),rgba(16,55,58,.63)),var(--texture-majolica) center/100% 100% no-repeat}
+  .open .scene-tag{bottom:auto;top:calc(56svh - 52px)}
+}
+
 </style>
 </head>
 <body>
