@@ -7,7 +7,7 @@
 <title>Oʻzbekistondagi reabilitatsiya markazi — Vector Recovery, Samarqand</title>
 <meta name="description" content="Alkogol, giyohvand moddalar va qimorga qaramlikda yordam: Samarqandda statsionar, Sogʻliqni saqlash vazirligi litsenziyasi. Bepul konsultatsiya, anonim, hisobga qoʻymaymiz.">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#FAF7F1">
+<meta name="theme-color" content="#173E40">
 <!-- seo -->
 <meta name="msvalidate.01" content="4F3E44C07FF31C59F0D8C8C4557FF5A1" />
 <meta name="yandex-verification" content="97ec3f3dec84a26f" />
@@ -401,6 +401,83 @@ html:not(.sc-on) [data-sc-in],html:not(.sc-on) [data-sc-stagger]>*{opacity:1;tra
 .names + p{margin-top:18px}
 .qa-a .note{margin-top:16px;font:500 14px/1.5 var(--sans);color:var(--ink-soft)}
 @media (prefers-reduced-motion:reduce){.qa summary::after{transition:none}}
+
+
+/* Vector — Samarkand Glaze / Night Glaze (design preview, 2026-12-05) */
+:root{
+  --forest:#173E40; --forest-2:#102F32; --forest-3:#245B5D;
+  --teal:#285F61; --sage:#729C98; --mint:#C3D5CD;
+  --cream:#E7E5DB; --paper:#F5F2E9; --line:#D8DCD3;
+  --ink:#173E40; --ink-soft:#405C5C; --saffron:#B7A078;
+  --glaze-white:#F7F3EA; --glaze-gold:#DFC08B;
+  --sc-canvas:var(--paper); --sc-surface:var(--cream);
+  --sc-ink:var(--ink); --sc-ink-soft:var(--ink-soft);
+  --sc-accent:var(--teal); --sc-accent-ink:var(--glaze-white);
+  --sc-shadow-color:183 46% 15%;
+}
+/* Retain the original locally hosted display/body fonts; use Manrope for reading. */
+.txt p,.names li{font:400 clamp(1rem,.96rem + .28vw,1.15rem)/1.72 var(--sans)}
+.txt h2,.qa summary,.txt .quote{font-family:var(--serif)}
+.txt p em{font-weight:500}
+.txt .label b,.tcol .label b{color:#577C78}
+.open .text p{font:400 clamp(1rem,.91rem + .36vw,1.23rem)/1.62 var(--sans);max-width:35em;color:var(--glaze-white)}
+.open .text p em{color:#DFE9DF;font-weight:500}
+.open h1,.open h1 em{color:var(--glaze-white)}
+.open .label{color:var(--glaze-gold)}
+.open .rule{background:var(--glaze-gold);opacity:.8}
+.open .hero-note,.open .hero-note a{color:var(--glaze-white)}
+.open .hero-note svg{color:var(--glaze-gold)}
+.open .hero-note a{text-decoration-color:var(--glaze-gold)}
+.open{background:var(--forest-2)}
+.open::before{background:
+  linear-gradient(180deg,rgba(16,47,50,.68) 0%,transparent 20%),
+  radial-gradient(ellipse at 8% 13%,rgba(183,160,120,.26) 0%,transparent 34%),
+  radial-gradient(ellipse at 28% 84%,rgba(36,91,93,.40) 0%,transparent 45%),
+  linear-gradient(90deg,#102f32 0%,rgba(23,62,64,.99) 28%,rgba(23,62,64,.94) 43%,rgba(23,62,64,.72) 54%,rgba(23,62,64,.25) 68%,transparent 84%)}
+.top{background:linear-gradient(110deg,rgba(23,62,64,.98),rgba(16,47,50,.88));padding-bottom:18px;border-bottom:1px solid rgba(195,213,205,.22)}
+.top .logo .mk,.top .logo .wm{filter:brightness(0) saturate(100%) invert(96%) sepia(9%) saturate(215%) hue-rotate(358deg) brightness(104%) contrast(96%)}
+.top .logo small{color:var(--glaze-white)}
+.top-nav a,.lang{background:rgba(23,62,64,.64);color:var(--glaze-white);box-shadow:0 0 0 1px rgba(195,213,205,.34)}
+.lang a{color:var(--glaze-white)}
+.lang a[aria-current="page"]{background:var(--cream);color:var(--forest-2)}
+@media(hover:hover) and (pointer:fine){
+  .top-nav a:hover,.lang a:not([aria-current]):hover{background:var(--forest-3);color:var(--glaze-white)}
+}
+.scene-tag{background:rgba(23,62,64,.92);color:var(--glaze-white)}
+.btn-main{color:var(--glaze-white);background:linear-gradient(115deg,#173E40,#245B5D,#336E70,#245B5D,#173E40);background-size:280% 100%;box-shadow:0 16px 28px -18px rgba(16,47,50,.75)}
+.btn-line,.dock .btn-line{color:var(--forest);background:linear-gradient(var(--paper),var(--paper)) padding-box,linear-gradient(115deg,#729C98,#285F61,#C3D5CD,#285F61,#729C98) border-box;background-size:100% 100%,280% 100%}
+.open .btn-main,.btn-main.on-dark{color:var(--forest-2);background:linear-gradient(115deg,#E7E5DB,#F7F3EA,#E9D8B7,#F7F3EA,#E7E5DB);background-size:280% 100%}
+.open .btn-line,.btn-line.on-dark{color:var(--glaze-white);border:1.5px solid rgba(231,229,219,.82);background:rgba(16,47,50,.35);animation:none}
+.open .btn-line:focus-visible,.top a:focus-visible{outline-color:var(--glaze-gold)}
+.pcard{background:rgba(23,62,64,.94);color:var(--glaze-white)}
+.pcard i,.pcard small{color:var(--mint)}
+.pcard li+li{border-color:rgba(195,213,205,.25)}
+.pcard i{border-color:rgba(195,213,205,.55)}
+.band-dark{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 170px,transparent 170px,transparent calc(100% - 170px),var(--forest) calc(100% - 170px),var(--paper) 100%),radial-gradient(ellipse at 11% 35%,rgba(183,160,120,.20),transparent 45%),linear-gradient(135deg,var(--forest-2),var(--forest-3),var(--forest))}
+.band-mint{background:linear-gradient(180deg,var(--paper) 0,transparent 160px,transparent calc(100% - 160px),var(--paper) 100%),radial-gradient(ellipse at 85% 25%,#E4D7BE,transparent 55%),linear-gradient(135deg,#DFE7DD,#C3D5CD,#E7E5DB)}
+.sign,.chess.sign{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 170px,transparent 170px),radial-gradient(ellipse at 12% 38%,rgba(183,160,120,.18),transparent 50%),linear-gradient(135deg,var(--forest-2),var(--forest-3))!important}
+.band-dark .label,.sign .label,.band-dark .txt .label b,.sign .txt .label b{color:var(--glaze-gold)}
+.band-dark .txt p,.sign .txt p{color:var(--glaze-white)}
+.band-dark .txt p em,.sign .txt p em,.band-dark .txt h2 em,.sign .txt h2 em,.sign .regards{color:var(--mint)}
+.dock{background:rgba(245,242,233,.97)}
+@media(max-width:1000px){
+  .open .text p{max-width:42em}
+  .top{padding-bottom:12px}
+}
+@media(max-width:640px){
+  .open .text p{font-size:1rem;line-height:1.62}
+  .open .label{letter-spacing:.19em;font-size:11px}
+  .band-dark{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 100px,transparent 100px,transparent calc(100% - 100px),var(--forest) calc(100% - 100px),var(--paper) 100%),linear-gradient(135deg,var(--forest-2),var(--forest-3))}
+  .chess.sign{background:linear-gradient(180deg,var(--paper) 0,var(--forest) 100px,transparent 100px),linear-gradient(135deg,var(--forest-2),var(--forest-3))!important}
+}
+@media(min-aspect-ratio:1/1) and (max-height:860px) and (min-width:1001px){
+  .open .text p{font-size:18px;line-height:1.54}
+}
+@media(max-aspect-ratio:1/1){
+  .open .bg::after{background:linear-gradient(180deg,rgba(16,47,50,.45),transparent 24%,transparent 60%,var(--forest-2) 100%)}
+  .open .text{background:radial-gradient(ellipse at 0 100%,rgba(183,160,120,.13),transparent 50%),linear-gradient(155deg,var(--forest-2),var(--forest))}
+  .open .text p{color:var(--glaze-white)}
+}
 
 </style>
 </head>
