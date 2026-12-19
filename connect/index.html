@@ -110,14 +110,14 @@
   const fragmentSource = `
     precision mediump float;
     uniform sampler2D artwork;
-    uniform bool premultiplied;
+
     varying vec2 texCoord;
     varying float light;
 
     void main() {
       vec4 color = texture2D(artwork, texCoord);
       vec3 lit = color.rgb * light;
-      if (premultiplied) lit = min(lit, vec3(color.a));
+      lit = min(lit, vec3(color.a));
       gl_FragColor = vec4(lit, color.a);
     }
   `;
@@ -140,12 +140,11 @@
     const canvas = document.createElement('canvas');
     canvas.className = image.className;
     canvas.setAttribute('aria-hidden', 'true');
-    // On mobile, keep WebGL off the page and composite premultiplied frames
-    // through a 2D canvas, so Safari never composites a transparent WebGL layer.
-    const renderCanvas = mobile ? document.createElement('canvas') : canvas;
-    const composite = mobile ? canvas.getContext('2d') : null;
-    const gl = renderCanvas.getContext('webgl', { antialias: !mobile, premultipliedAlpha: mobile });
-    if (!gl || (mobile && !composite)) return null;
+    // Composite premultiplied frames through 2D canvas on all screen sizes.
+    const renderCanvas = document.createElement('canvas');
+    const composite = canvas.getContext('2d');
+    const gl = renderCanvas.getContext('webgl', { antialias: false, premultipliedAlpha: true });
+    if (!gl || !composite) return null;
 
     const program = gl.createProgram();
     for (const [type, source] of [[gl.VERTEX_SHADER, vertexSource], [gl.FRAGMENT_SHADER, fragmentSource]]) {
@@ -158,7 +157,6 @@
     gl.linkProgram(program);
     if (!gl.getProgramParameter(program, gl.LINK_STATUS)) return null;
     gl.useProgram(program);
-    gl.uniform1i(gl.getUniformLocation(program, 'premultiplied'), mobile ? 1 : 0);
 
     const buffer = gl.createBuffer();
     gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
@@ -169,7 +167,7 @@
 
     const texture = gl.createTexture();
     gl.bindTexture(gl.TEXTURE_2D, texture);
-    gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, mobile);
+    gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, image);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
@@ -189,11 +187,9 @@
     canvas.width = pixelWidth;
     canvas.height = Math.round(pixelWidth / aspect);
     canvas.style.aspectRatio = String(aspect);
-    if (mobile) {
-      renderCanvas.width = canvas.width;
-      renderCanvas.height = canvas.height;
-      composite.globalCompositeOperation = 'copy';
-    }
+    renderCanvas.width = canvas.width;
+    renderCanvas.height = canvas.height;
+    composite.globalCompositeOperation = 'copy';
     let failed = false;
     renderCanvas.addEventListener('webglcontextlost', () => {
       if (failed) return;
@@ -214,7 +210,7 @@
         gl.clear(gl.COLOR_BUFFER_BIT);
         gl.uniform1f(time, seconds * (index ? -.72 : .84));
         gl.drawArrays(gl.TRIANGLES, 0, geometry.length / 2);
-        if (composite) composite.drawImage(renderCanvas, 0, 0);
+        composite.drawImage(renderCanvas, 0, 0);
       },
       remove() {
         failed = true;
